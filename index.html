@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oreamnos Gear - Outdoor Equipment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        
+        .bg-navy { background-color: #0F1A2C; }
+        .bg-navy-light { background-color: #1A2A3A; }
+        .text-navy { color: #0F1A2C; }
+        .border-navy { border-color: #0F1A2C; }
+        .hover\:bg-navy-light:hover { background-color: #1A2A3A; }
+        .bg-soft { background-color: #F5F6F8; }
+        .ring-navy { --tw-ring-color: #0F1A2C; }
+        .accent-navy { accent-color: #0F1A2C; }
+    </style>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="bg-white pt-20" overflow-x-hidden>
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm shadow-sm px-6 py-4 flex items-center justify-between flex-wrap z-50 border-b border-gray-100">
+        <div class="flex items-center gap-3">
+            <img src="assets/images/logo1.png" alt="Logo Oreamnos Gear" class="h-10 w-auto" />
+            <span class="text-xl font-bold text-navy">Oreamnos Gear</span>
+        </div>
+
+        <div class="flex items-center gap-6 text-xs md:text-sm font-medium text-gray-600">
+            <a href="#about" class="hover:text-navy transition">About</a>
+            <a href="#products" class="hover:text-navy transition">Products</a>
+            <a href="#contact" class="hover:text-navy transition">Contact</a>
+            <a href="login.html" class="bg-navy text-white px-5 py-2 rounded-full hover:bg-navy-light transition">
+                Login
+            </a>
+        </div>
+    </nav>
+
+    
+    <section class="relative bg-navy text-white">
+        <img src="assets/images/hero.png" alt="Hero Outdoor" class="w-full h-[600px] object-cover opacity-30 inset-0 object-center" />
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">To Infinity And Beyond!</h1>
+            <p class="text-lg md:text-xl mb-6 max-w-xl text-gray-300">Explore every trail with gear you can trust.</p>
+            <a href="#about" class="bg-white text-navy px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                Get Started
+            </a>
+        </div>
+    </section>
+
+    
+    <section id="about" class="max-w-6xl mx-auto px-5 py-20">
+        <h2 class="text-3xl font-bold text-navy border-b-4 border-navy inline-block pb-2 mb-10">About Us</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="md:col-span-2">
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    We provide reliable outdoor equipment designed for people who love hiking, camping, and exploring nature. 
+                    Our mission is to help every adventurer travel farther, safer, and with confidence.
+                </p>
+            </div>
+            <div class="bg-soft p-6 rounded-xl shadow-sm border border-gray-200">
+                <h4 class="font-bold text-navy text-lg mb-2">📌 Store Info</h4>
+                <p><strong>Established:</strong> 2020</p>
+                <p><strong>Location:</strong> Bandung, Indonesia</p>
+                <p><strong>Products:</strong> 100+ outdoor items</p>
+                <p><strong>Customers:</strong> 500+ satisfied hikers</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="products" class="bg-soft py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-navy border-b-4 border-navy inline-block pb-2 mb-10">Our Products</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition border border-gray-200">
+                    <img src="assets/images/tas.png" alt="Luxury Backpacks" class="w-full h-56 object-cover" />
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold text-navy">Luxury Backpacks</h3>
+                        <p class="text-gray-600 mt-1">Lightweight and spacious for every adventure.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition border border-gray-200">
+                    <img src="assets/images/tenda.png" alt="Alpine Tent" class="w-full h-56 object-cover" />
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold text-navy">Alpine Tent</h3>
+                        <p class="text-gray-600 mt-1">Waterproof shelter built for every weather.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition border border-gray-200">
+                    <img src="assets/images/sepatu.png" alt="Trek Pro Boots" class="w-full h-56 object-cover" />
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold text-navy">Trek Pro Boots</h3>
+                        <p class="text-gray-600 mt-1">Durable grip and comfort for every trail.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold text-navy border-b-4 border-navy inline-block pb-2 mb-10">What Our Customers Say</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-soft p-6 rounded-xl shadow-sm border border-gray-200">
+                <p class="italic text-gray-700">"The backpack is incredibly comfortable for long hikes."</p>
+                <p class="font-semibold text-navy mt-3">— Feroo Desai</p>
+            </div>
+            <div class="bg-soft p-6 rounded-xl shadow-sm border border-gray-200">
+                <p class="italic text-gray-700">"Excellent quality and fast delivery!"</p>
+                <p class="font-semibold text-navy mt-3">— Virendra Wadhwa</p>
+            </div>
+            <div class="bg-soft p-6 rounded-xl shadow-sm border border-gray-200">
+                <p class="italic text-gray-700">"My camping trip was much easier with this gear."</p>
+                <p class="font-semibold text-navy mt-3">— Zain Ali</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-soft py-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-navy border-b-4 border-navy inline-block pb-2 mb-10">FAQ</h2>
+
+            <details class="bg-white p-5 rounded-xl shadow-sm mb-4 border border-gray-200 open:bg-gray-50">
+                <summary class="font-semibold text-navy cursor-pointer">Are Oreamnos Gear products authentic?</summary>
+                <p class="mt-3 text-gray-700 border-t border-gray-200 pt-3">Yes, all of our products are 100% authentic and sourced from official distributors.p>
+            </details>
+
+            <details class="bg-white p-5 rounded-xl shadow-sm mb-4 border border-gray-200 open:bg-gray-50">
+                <summary class="font-semibold text-navy cursor-pointer">Do the products come with a warranty?</summary>
+                <p class="mt-3 text-gray-700 border-t border-gray-200 pt-3">Each product comes with a 1-year warranty covering manufacturing defectsp>
+            </details>
+
+            <details class="bg-white p-5 rounded-xl shadow-sm mb-4 border border-gray-200 open:bg-gray-50">
+                <summary class="font-semibold text-navy cursor-pointer">How can I place an order?</summary>
+                <p class="mt-3 text-gray-700 border-t border-gray-200 pt-3">Please fill out the order form below, or contact us via WhatsApp at 0812-1908-4796.</p>
+            </details>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold text-navy border-b-4 border-navy inline-block pb-2 mb-10">Order Form</h2>
+        <form action="#" method="get" class="bg-white p-8 rounded-xl shadow-sm border border-gray-200">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block font-semibold text-gray-700 mb-1">Full Name</label>
+                    <input type="text" name="nama" placeholder="Enter your name" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-navy" required />
+                </div>
+                <div>
+                    <label class="block font-semibold text-gray-700 mb-1">Email</label>
+                    <input type="email" name="email" placeholder="example@gmail.com" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-navy" required />
+                </div>
+                <div>
+                    <label class="block font-semibold text-gray-700 mb-1">Order Date</label>
+                    <input type="date" name="tanggal" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-navy" required />
+                </div>
+                <div>
+                    <label class="block font-semibold text-gray-700 mb-1">Select Product</label>
+                    <select name="produk" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-navy" required>
+                        <option value="">-- Select --</option>
+                        <option value="backpack">Luxury Backpacks</option>
+                        <option value="tent">Alpine Tent</option>
+                        <option value="boots">Trek Pro Boots</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="mt-6">
+                <label class="block font-semibold text-gray-700 mb-2">Shipping Method</label>
+                <div class="flex flex-wrap gap-4">
+                    <label><input type="radio" name="pengiriman" value="cod" checked /> Cash on Delivery (COD)</label>
+                    <label><input type="radio" name="pengiriman" value="transfer" /> Bank Transfer</label>
+                    <label><input type="radio" name="pengiriman" value="qris" /> QRIS / E-Wallet</label>
+                </div>
+            </div>
+
+            <button type="submit" class="mt-6 bg-navy text-white px-8 py-3 rounded-full font-semibold hover:bg-navy-light transition">
+                Order Now
+            </button>
+        </form>
+    </section>
+
+<section id="contact" class="bg-navy text-white py-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8 items-stretch">
+            
+            <!-- KIRI: Google Maps -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-lg h-80 md:h-auto min-h-[300px]">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126748.5632791073!2d107.5730893275775!3d-6.917463877813209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6398252477f%3A0x146a1f93d3e815b2!2sBandung%2C%20Kota%20Bandung%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1712345678901!5m2!1sid!2sid" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0; min-height:300px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <!-- KANAN: Info Kontak + Medsos -->
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-8 flex flex-col justify-center border border-white/20">
+                
+                <!-- Email -->
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center text-xl">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-300">Email</p>
+                        <p class="font-semibold">support@oreamnos.com</p>
+                    </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center text-xl">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-300">Phone</p>
+                        <p class="font-semibold">+62 812-1908-4796</p>
+                    </div>
+                </div>
+
+                <!-- Address -->
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center text-xl">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-300">Address</p>
+                        <p class="font-semibold">Jl. Raya Bandung No. 25, Bandung, Jawa Barat</p>
+                    </div>
+                </div>
+
+                <!-- Garis pemisah -->
+                <div class="border-t border-white/20 my-4"></div>
+
+                <!-- Media Sosial -->
+                <div>
+                    <p class="text-sm text-gray-300 mb-3">Follow us on social media</p>
+                    <div class="flex gap-4">
+                        <!-- Instagram -->
+                        <a href="https://instagram.com/oreamnosgear" target="_blank" 
+                           class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center text-2xl hover:bg-white/30 hover:scale-110 transition-all duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <!-- Twitter / X -->
+                        <a href="https://twitter.com/oreamnosgear" target="_blank" 
+                           class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center text-2xl hover:bg-white/30 hover:scale-110 transition-all duration-300">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <!-- Threads -->
+                        <a href="https://threads.net/@oreamnosgear" target="_blank" 
+                           class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center text-2xl hover:bg-white/30 hover:scale-110 transition-all duration-300">
+                            <i class="fab fa-threads"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<footer class="bg-[#0A111F] text-white py-5">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-3">
+ 
+        <div class="flex items-center gap-3">
+            <img src="assets/images/logo3.png" alt="Logo Footer" class="h-12 w-auto" style="transform: scaleX(-1);"/>
+            <span class="text-lg font-bold text-white">Oreamnos Gear</span>
+        </div>
+
+        <div class="text-center md:text-right">
+            <p class="text-sm">© 2026 Oreamnos Gear by Zuhrul</p>
+            <p class="text-xs text-gray-400">All rights reserved</p>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
